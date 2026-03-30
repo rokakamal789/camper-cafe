@@ -1,0 +1,51 @@
+body{
+    background-image: url(coffe.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.menu{
+    width: 55%;
+    background-color: ddb783;
+    margin:30px auto;
+    text-align: center;
+    padding: 30px 15px;
+}
+.menu h1 {
+  text-align: center;
+  font-weight: 500px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.menu label{
+  text-align: center;
+  font-style: oblique;
+}
+.line{
+border: 2px maroon solid;
+width: 100%;
+
+}
+.items{
+display: flex;
+text-align: left;
+justify-content: space-between;
+
+}
+li{
+  list-style: none;
+}
+.items2{
+  display: flex;
+text-align: left;
+justify-content: space-between;
+}
+.end{
+  text-align: center;
+}
+.end a{
+  color: brown;
+}
+.menu h3{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
